@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureTask - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container dashboard-container">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <h1>My Tasks</h1>
+            <button id="logoutBtn" class="secondary-btn" style="width: auto; padding: 8px 16px;">Logout</button>
+        </div>
+
+        <form id="taskForm">
+            <div class="form-group">
+                <input type="text" id="taskTitle" placeholder="What needs to be done?" required>
+            </div>
+            <div class="form-group">
+                <textarea id="taskDesc" placeholder="Description (optional)" rows="3"></textarea>
+            </div>
+            <div class="form-row">
+                <div class="form-group col">
+                    <label>Priority</label>
+                    <select id="taskPriority">
+                        <option value="low">Low</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+                <div class="form-group col">
+                    <label>Deadline</label>
+                    <input type="date" id="taskDeadline">
+                </div>
+                <div class="form-group col">
+                    <label>Category</label>
+                    <input type="text" id="taskCategory" placeholder="e.g. Work, Personal">
+                </div>
+            </div>
+            <button type="submit">Add Task</button>
+        </form>
+
+        <div id="taskList" class="task-list">
+            <!-- Tasks will be injected here -->
+            <p class="subtitle">Loading tasks...</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

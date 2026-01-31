@@ -1,0 +1,11 @@
+node_modules
+npm-debug.log
+Dockerfile
+docker-compose.yml
+.git
+.gitignore
+.env
+README.md
+postman_collection.json
+test_register.js
+test_task_features.js
